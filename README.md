@@ -6,7 +6,7 @@ An AI-driven, data-first web platform that selects the most balanced **Playing X
 
 ---
 
-## 🚀 Quick Start (Local
+## 🚀 Quick Start (Local)
 
 ### Option A — PowerShell Server (No Node required)
 ```powershell
